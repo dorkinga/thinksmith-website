@@ -308,6 +308,12 @@
   .safe h4{font-size:17px;}
   .safe p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;max-width:64ch;}
   .safe a{font-size:13.5px;color:var(--teal-deep);text-decoration:underline;white-space:nowrap;}
+  /* Safeguard strip on phones (2026-12-03, now reachable from the menu): let the
+     text take the full width beside the icon and drop the link onto its own
+     line, instead of squeezing all three into one row. */
+  .safe .wrap{flex-wrap:wrap;}
+  .safe .wrap > div:nth-child(2){flex:1 1 260px;min-width:0;}
+  @media (max-width:640px){ .safe a{margin-left:70px;} }
 
   /* PRICING */
   .pricing h2{font-size:34px;}
@@ -564,6 +570,7 @@
       <a href="#why">Why it works</a>
       <a href="#difference">The difference</a>
       <a href="#who">Who it's for</a>
+      <a href="#safeguard">Safeguard</a>
       <a href="#our-story" class="story-open">Our story</a>
       <a href="#research">Research</a>
       <a href="#pricing">Pricing</a>
@@ -650,7 +657,7 @@
   <div class="wrap">
     <div class="eyebrow">How children actually learn</div>
     <h2>First the challenge. Then the knowledge. Then teach it.</h2>
-    <p style="margin-top:16px;font-size:15.5px;color:var(--ink-soft);max-width:66ch;">The order is the insight — and teaching others is where it locks in. Researchers have studied both for decades; ThinkSmith is the first platform built entirely around them, at the scale of one child working from home. The 17.31% exam improvement wasn't produced by better teachers or harder content. For the ten courses that could be compared directly, the instructors and courses were the same as in their previous, lecture-centred offerings — the students were new cohorts, and the only variable was this method.</p>
+    <p style="margin-top:16px;font-size:15.5px;color:var(--ink-soft);max-width:66ch;">The order is the insight — and teaching others is where it locks in. Researchers have studied both for decades; ThinkSmith is built entirely around them, at the scale of one child working from home. The 17.31% exam improvement wasn't produced by better teachers or harder content. For the ten courses that could be compared directly, the instructors and courses were the same as in their previous, lecture-centred offerings — the students were new cohorts, and the only variable was this method.</p>
     <div class="stage-list">
       <div class="stage">
         <div class="stagenum">STAGE 1</div>
@@ -677,13 +684,6 @@
       </div>
       <div class="stage">
         <div class="stagenum">STAGE 4</div>
-        <div>
-          <h4>Reflect</h4>
-          <p>They receive feedback on their own work and write a reflection on what changed in their thinking — the closest thing to a one-on-one teacher conference at this scale.</p>
-        </div>
-      </div>
-      <div class="stage">
-        <div class="stagenum">STAGE 5</div>
         <div>
           <h4>See their Thinking Outcome</h4>
           <p>A synthesis across five competencies and a narrative of how their thinking developed that activity — and a clear read on whether they're ready to move on. They keep going if they want — the next challenge is theirs to choose.</p>
@@ -730,8 +730,8 @@
         <p>One dashboard for every child. Email login or a simple 4-digit PIN for younger kids — no juggling separate accounts or logins per subject.</p>
       </div>
       <div class="who-card">
-        <h4>Independent teens</h4>
-        <p>Older students register and run their own dashboard, no parent account required, while you still see the weekly rollup of how their thinking is developing.</p>
+        <h4>Teens and adult learners</h4>
+        <p>Teens work from their own login on the family account you set up, while you still see the weekly rollup of how their thinking is developing. Learners 18 and over, such as college and university students, can register and subscribe on their own.</p>
       </div>
       <div class="who-card">
         <h4>Co-ops and umbrella programs</h4>
@@ -850,12 +850,12 @@
   </div>
 </section>
 
-<section class="safe">
+<section class="safe" id="safeguard">
   <div class="wrap">
     <div class="icon">S</div>
     <div>
       <h4>What we share if a child may be at risk</h4>
-      <p>Every message a child writes is screened for signs of distress before our AI coach is allowed to reply. If a report to a child-protection authority is ever appropriate, we disclose only a learner's name, grade, and region, and their parent's name and email — never a date of birth, address, or phone number. Learner records are held in Canada. We don't sell or share family information or show advertising.</p>
+      <p>Every message a child writes is screened for signs of distress before our AI coach is allowed to reply. If a report to a child-protection authority is ever appropriate, we disclose only a learner's first name, grade, and region, and their parent's name and email — never a date of birth, address, or phone number. Learner records are held in Canada; to write Ms. Rivera's replies, a child's words are processed by our AI provider, Anthropic, in the United States. We don't sell or share family information or show advertising. Our team does not read children's conversations or browse their work &mdash; a learner's information is opened only when a safety flag is raised.</p>
     </div>
     <a href="#" id="policyOpen">Read full policy →</a>
   </div>
@@ -868,10 +868,10 @@
     <div class="price-grid">
       <div class="price-card">
         <span class="price-flag">🇺🇸 United States</span>
-        <div class="amt">$30<span class="per">/month USD</span></div>
-        <div class="per">or $300/year USD — 2 months free</div>
+        <div class="amt">$25<span class="per">/month USD</span></div>
+        <div class="per">for your first child &middot; $20/month USD for each additional child</div>
         <ul>
-          <li>Every child on the family plan</li>
+          <li>Learners 18 and over: $25/month USD on their own account</li>
           <li>Full Ontario &amp; Texas curriculum mapping</li>
           <li>Weekly parent dashboard &amp; observations</li>
           <li>Set up directly with our founding team</li>
@@ -879,10 +879,10 @@
       </div>
       <div class="price-card">
         <span class="price-flag">🇨🇦 Canada</span>
-        <div class="amt">$40<span class="per">/month CAD</span></div>
-        <div class="per">or $400/year CAD — 2 months free</div>
+        <div class="amt">$30<span class="per">/month CAD</span></div>
+        <div class="per">for your first child &middot; $20/month CAD for each additional child</div>
         <ul>
-          <li>Every child on the family plan</li>
+          <li>Learners 18 and over: $30/month CAD on their own account</li>
           <li>Full Ontario &amp; Texas curriculum mapping</li>
           <li>Weekly parent dashboard &amp; observations</li>
           <li>Set up directly with our founding team</li>
@@ -904,7 +904,7 @@
 <section class="final">
   <div class="wrap">
     <h2>Give your child a reason to learn — before the lesson.</h2>
-    <p>The method behind ThinkSmith has been tested for years — 1,742 students in the Ubon Ratchathani pilot study. This platform is new, and we're onboarding a small number of founding families directly with our team to get it right from day one.</p>
+    <p>The method behind ThinkSmith was tested in a pilot study with 1,742 university students at Ubon Ratchathani University. This platform is new, and we're onboarding a small number of founding families directly with our team to get it right from day one.</p>
     <a href="#contact" class="btn contact-open">Join our founding family trial &rarr;</a>
     <p style="margin-top:14px;font-size:13.5px;">No mail app needed &mdash; the form opens right here.</p>
   </div>
@@ -922,7 +922,7 @@
     <div class="wrap">
       <div class="eyebrow">Our story</div>
       <h1>Built by someone who had to figure out how learning actually works.</h1>
-      <p class="lede">ThinkSmith didn&rsquo;t start as a business plan. It started with a student who had to work twice as hard to succeed in traditional classrooms that are designed for memorization and rote memorization, not deep understanding &mdash; and who later helped prove a better way across 1,742 university students.</p>
+      <p class="lede">ThinkSmith didn&rsquo;t start as a business plan. It started with a student who had to work twice as hard to succeed in traditional classrooms that are designed for rote memorization, not deep understanding &mdash; and who later helped prove a better way across 1,742 university students.</p>
     </div>
   </header>
 
@@ -979,7 +979,7 @@
 </div><!-- /#storyContent -->
 
 <footer>
-  <div class="wrap">© 2026 ThinkSmith. All rights reserved. · <a href="safety-plan.html" style="color:inherit;">Digital Safety Plan</a> · <a href="#contact-us" class="msg-open" style="color:inherit;">Contact</a></div>
+  <div class="wrap">© 2026 ThinkSmith Multiplier Inc. All rights reserved. · <a href="safety-plan.html" style="color:inherit;">Digital Safety Plan</a> · <a href="#contact-us" class="msg-open" style="color:inherit;">Contact</a></div>
 </footer>
 
 <!-- ── Safeguarding policy ──────────────────────────────────────────────── -->
@@ -999,8 +999,8 @@
       itself, and the layer we build on top for our own classroom.</p>
 
     <p><b>Tier 1 &mdash; Foundation.</b> Our AI coach is built on Claude, made by Anthropic.
-      Anthropic's own safety systems apply to everything the coach produces, preventing
-      harmful, illegal, or exploitative content at the source. This protection is always on
+      Anthropic's own safety systems apply to everything the coach produces and are designed
+      to reduce harmful, illegal, or exploitative content at the source. This protection is always on
       and does not depend on us.</p>
 
     <p><b>Tier 2 &mdash; ThinkSmith.</b> The foundation layer cannot know what a good lesson
@@ -1035,9 +1035,13 @@
       <li><b>She works to fixed teaching rules.</b> She guides thinking rather than supplying
         answers &mdash; that is the whole point of ThinkSmith &mdash; and those rules are the
         same for every child, every time.</li>
-      <li><b>Every exchange is stored, and our team reviews them.</b> Conversations between a
-        child and the coach are retained and read by ThinkSmith team members as part of our
-        ongoing quality and safety checks.</li>
+      <li><b>Our team does not read conversations as routine.</b> Conversations between a child
+        and the coach are stored securely, but ThinkSmith team members do not read them or browse
+        a child's work during everyday work, and never by random sampling. In our admin tools a
+        child appears only as an anonymous code, and no one at ThinkSmith can see a child's
+        password or PIN. A learner's information is opened only when a specific flag is raised
+        &mdash; a sign a child may be at risk, an inappropriate comment, the AI going beyond its
+        role, or a report from the child &mdash; and every opening is recorded.</li>
     </ul>
     <p>We are continuing to add to this layer. It is the part of the system we work on most.</p>
 
@@ -1055,7 +1059,7 @@
     <h5>What information is shared</h5>
     <p>To allow an authority to assess immediate risk and contact a parent, we share only:</p>
     <ul>
-      <li>The learner's full name and grade</li>
+      <li>The learner's first name and grade</li>
       <li>Their province or state</li>
       <li>The parent or guardian's name and email address</li>
     </ul>
@@ -1215,8 +1219,9 @@
     <ol>
       <li><b>Try it.</b> The student tackles an open-ended challenge alone, focusing on effort and
         problem-solving rather than recall.</li>
-      <li><b>See peer ideas.</b> They read anonymous attempts from peers, sparking fresh
-        perspectives on the same problem.</li>
+      <li><b>See peer ideas.</b> In the university pilot, students read anonymous attempts from
+        classmates, sparking fresh perspectives on the same problem. On ThinkSmith, the three
+        peers are AI &mdash; children never see or contact other children.</li>
       <li><b>Give and get feedback.</b> They write constructive feedback and receive it,
         sharpening critical reasoning and self-correction.</li>
       <li><b>Synthesise.</b> In the university pilot, small groups combined their ideas into a
