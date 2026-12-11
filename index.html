@@ -308,6 +308,8 @@
   .safe h4{font-size:17px;}
   .safe p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;max-width:64ch;}
   .safe a{font-size:13.5px;color:var(--teal-deep);text-decoration:underline;white-space:nowrap;}
+  /* Two links in the Safeguard strip (2026-12-11): the pop-up summary and the full plan page. */
+  .safe-links{display:flex;flex-direction:column;gap:8px;}
   /* Safeguard strip on phones (2026-12-03, now reachable from the menu): let the
      text take the full width beside the icon and drop the link onto its own
      line, instead of squeezing all three into one row. */
@@ -862,7 +864,10 @@
       <h4>What we share if a child may be at risk</h4>
       <p>Every message a child writes is screened for signs of distress before our AI coach is allowed to reply. If a report to a child-protection authority is ever appropriate, we disclose only a learner's first name, grade, and region, and their parent's name and email — never a date of birth, address, or phone number. Learner records are held in Canada; to write Ms. Rivera's replies, a child's words are processed by our AI provider, Anthropic, in the United States. We don't sell or share family information or show advertising. Our team does not read children's conversations or browse their work &mdash; a learner's information is opened only when a safety flag is raised.</p>
     </div>
-    <a href="#" id="policyOpen">Read full policy →</a>
+    <div class="safe-links">
+      <a href="#" id="policyOpen">Read full policy →</a>
+      <a href="safety-plan.html">Our Digital Safety Plan →</a>
+    </div>
   </div>
 </section>
 
