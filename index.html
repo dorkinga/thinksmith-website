@@ -326,6 +326,11 @@
   .price-card ul{list-style:none;padding:0;margin:18px 0 0;font-size:14px;color:var(--ink-soft);}
   .price-card li{padding:6px 0;padding-left:20px;position:relative;}
   .price-card li::before{content:'—';position:absolute;left:0;color:var(--teal);}
+  /* Free-trial line and sign-up button (launch version, 2026-12-04). */
+  .trial-line{margin-top:14px;font-size:15.5px;color:var(--ink-soft);max-width:70ch;}
+  .trial-line b{color:var(--ink);}
+  .price-foot{margin-top:26px;text-align:center;}
+  .price-foot p{font-size:12.5px;color:var(--ink-soft);margin-top:12px;}
   .price-flag{
     font-size:12px;background:var(--paper-dim);color:var(--ink-soft);display:inline-block;
     padding:3px 10px;border-radius:20px;font-weight:600;margin-bottom:14px;
@@ -578,7 +583,7 @@
     </div>
     <div class="navactions">
       <a href="https://app.thinksmith.ca/login" class="btn ghost">Log in</a>
-      <a href="#contact" class="btn contact-open">Join family trial &rarr;</a>
+      <a href="https://app.thinksmith.ca/register-parent" class="btn">Start free trial &rarr;</a>
     </div>
   </div>
 </nav>
@@ -863,31 +868,38 @@
 
 <section class="pricing" id="pricing">
   <div class="wrap">
-    <div class="eyebrow">Now welcoming founding families</div>
+    <div class="eyebrow">Pricing</div>
     <h2>Simple pricing, no surprises.</h2>
+    <p class="trial-line"><b>Start with 14 days free</b> &mdash; for every child in your family. A card is needed to start; cancel any time before the trial ends and you won&rsquo;t be charged.</p>
     <div class="price-grid">
       <div class="price-card">
         <span class="price-flag">🇺🇸 United States</span>
         <div class="amt">$25<span class="per">/month USD</span></div>
         <div class="per">for your first child &middot; $20/month USD for each additional child</div>
+        <div class="per"><b>Or pay yearly: $250/year USD</b> for your first child &mdash; two months free</div>
         <ul>
-          <li>Learners 18 and over: $25/month USD on their own account</li>
+          <li>Learners 18 and over: $25/month or $250/year USD on their own account</li>
           <li>Full Ontario &amp; Texas curriculum mapping</li>
           <li>Weekly parent dashboard &amp; observations</li>
-          <li>Set up directly with our founding team</li>
+          <li>Cancel any time from your dashboard</li>
         </ul>
       </div>
       <div class="price-card">
         <span class="price-flag">🇨🇦 Canada</span>
         <div class="amt">$30<span class="per">/month CAD</span></div>
         <div class="per">for your first child &middot; $20/month CAD for each additional child</div>
+        <div class="per"><b>Or pay yearly: $300/year CAD</b> for your first child &mdash; two months free</div>
         <ul>
-          <li>Learners 18 and over: $30/month CAD on their own account</li>
+          <li>Learners 18 and over: $30/month or $300/year CAD on their own account</li>
           <li>Full Ontario &amp; Texas curriculum mapping</li>
           <li>Weekly parent dashboard &amp; observations</li>
-          <li>Set up directly with our founding team</li>
+          <li>Cancel any time from your dashboard</li>
         </ul>
       </div>
+    </div>
+    <div class="price-foot">
+      <a href="https://app.thinksmith.ca/register-parent" class="btn">Start your free trial &rarr;</a>
+      <p>Taxes are added at checkout where they apply. Payments are processed by Paddle.com, our Merchant of Record.</p>
     </div>
   </div>
 </section>
@@ -904,9 +916,8 @@
 <section class="final">
   <div class="wrap">
     <h2>Give your child a reason to learn — before the lesson.</h2>
-    <p>The method behind ThinkSmith was tested in a pilot study with 1,742 university students at Ubon Ratchathani University. This platform is new, and we're onboarding a small number of founding families directly with our team to get it right from day one.</p>
-    <a href="#contact" class="btn contact-open">Join our founding family trial &rarr;</a>
-    <p style="margin-top:14px;font-size:13.5px;">No mail app needed &mdash; the form opens right here.</p>
+    <p>The method behind ThinkSmith was tested in a pilot study with 1,742 university students at Ubon Ratchathani University. Start with 14 days free &mdash; a card is needed to start, and you won&rsquo;t be charged if you cancel before the trial ends.</p>
+    <a href="https://app.thinksmith.ca/register-parent" class="btn">Start your free trial &rarr;</a>
   </div>
 </section>
 
@@ -971,15 +982,15 @@
   <section class="story-cta">
     <div class="wrap">
       <h2>Give your child the structure to thrive.</h2>
-      <p>Join the founding families building a better way to learn at home.</p>
-      <a class="btn contact-open" href="#contact">Join our founding family trial &rarr;</a>
+      <p>Start with 14 days free, and see how your child&rsquo;s thinking grows.</p>
+      <a class="btn" href="https://app.thinksmith.ca/register-parent">Start your free trial &rarr;</a>
     </div>
   </section>
 
 </div><!-- /#storyContent -->
 
 <footer>
-  <div class="wrap">© 2026 ThinkSmith Multiplier Inc. All rights reserved. · <a href="safety-plan.html" style="color:inherit;">Digital Safety Plan</a> · <a href="#contact-us" class="msg-open" style="color:inherit;">Contact</a></div>
+  <div class="wrap">© 2026 ThinkSmith Multiplier Inc. All rights reserved. · <a href="terms.html" style="color:inherit;">Terms of Service</a> · <a href="refund.html" style="color:inherit;">Refund Policy</a> · <a href="privacy.html" style="color:inherit;">Privacy Policy</a> · <a href="safety-plan.html" style="color:inherit;">Digital Safety Plan</a> · <a href="#contact-us" class="msg-open" style="color:inherit;">Contact</a></div>
 </footer>
 
 <!-- ── Safeguarding policy ──────────────────────────────────────────────── -->
@@ -1079,53 +1090,11 @@
   </div>
 </div>
 
-<!-- ── Contact form ─────────────────────────────────────────────────────────
-     A dialog rather than a section at the foot of the page: a parent who
-     clicks "Contact us" expects to be asked something, not to be scrolled
-     somewhere. It also means every contact button on the page leads to the
-     same place. -->
-<div class="ovl" id="contactOvl" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
-  <div class="modal narrow" id="contactModal">
-    <button class="x" id="contactClose" aria-label="Close">&times;</button>
-    <div id="contactBody">
-    <div class="eyebrow">Get in touch</div>
-    <h3 id="contactTitle">Tell us about your family</h3>
-    <p style="margin-bottom:18px;">We're onboarding a small number of founding families directly.
-      Send us a note and someone from our team will reply, usually within a working day.</p>
-
-    <div class="cform" id="cform">
-      <div class="cfield">
-        <label for="cf-name">Your full name <span class="req">*</span></label>
-        <input id="cf-name" type="text" autocomplete="name" maxlength="120" />
-      </div>
-      <div class="cfield">
-        <label for="cf-email">Your email address <span class="req">*</span></label>
-        <input id="cf-email" type="email" autocomplete="email" maxlength="200" />
-      </div>
-      <div class="cfield">
-        <label for="cf-msg">Why are you interested in ThinkSmith? <span class="req">*</span></label>
-        <textarea id="cf-msg" maxlength="4000" placeholder="Your children's ages, the curriculum you use, and what you're hoping ThinkSmith will help with."></textarea>
-      </div>
-      <div class="hp" aria-hidden="true">
-        <label for="cf-web">Leave this field empty</label>
-        <input id="cf-web" type="text" tabindex="-1" autocomplete="off" />
-      </div>
-      <button id="cf-send" class="btn">Submit &rarr;</button>
-      <div class="cmsg" id="cf-msgbox" role="status" aria-live="polite"></div>
-      <p style="font-size:12.5px;color:var(--ink-soft);margin-top:16px;">
-        Goes straight to our team. Just have a question?
-        <a href="#contact-us" class="msg-open" style="color:var(--teal-deep);">Contact us</a> instead.
-      </p>
-    </div>
-    </div>
-  </div>
-</div>
-
 <!-- ── Contact (general messages, 2026-11-26) ──────────────────────────────
      Opened by the "Contact" link in the header, the footer and the safety
-     pop-up. Separate from the family trial form above: it posts kind:'contact'
+     pop-up. It posts kind:'contact'
      to the same contact-enquiry function, which files it in the Team Admin
-     CONTACT tab (the trial form files in INVITES) and emails the team. -->
+     CONTACT tab, and emails the team. -->
 <div class="ovl" id="msgOvl" role="dialog" aria-modal="true" aria-labelledby="msgTitle">
   <div class="modal narrow" id="msgModal">
     <button class="x" id="msgClose" aria-label="Close">&times;</button>
@@ -1155,8 +1124,8 @@
       <button id="mf-send" class="btn">Send message &rarr;</button>
       <div class="cmsg" id="mf-msgbox" role="status" aria-live="polite"></div>
       <p style="font-size:12.5px;color:var(--ink-soft);margin-top:16px;">
-        Interested in the founding family trial?
-        <a href="#contact" class="contact-open" style="color:var(--teal-deep);">Join here</a> instead.
+        Ready to begin?
+        <a href="https://app.thinksmith.ca/register-parent" style="color:var(--teal-deep);">Start your free trial</a> instead.
       </p>
     </div>
     </div>
@@ -1354,20 +1323,11 @@
 
   var policy = wire("policyOvl", "policyModal", "policyOpen", "policyClose");
 
-  // Contact: several buttons, one dialog. wire() takes a single trigger id, so
-  // the extra triggers are attached here.
-  var contact = wire("contactOvl", "contactModal", "contactClose", "contactClose");
-  var contactOvl = document.getElementById("contactOvl");
-  function openContact(e) {
-    if (e) e.preventDefault();
-    contactOvl.style.display = "flex";
-    document.body.style.overflow = "hidden";
-    var f = document.getElementById("cf-name");
-    if (f) f.focus();
-  }
-  Array.prototype.forEach.call(document.querySelectorAll(".contact-open"), function (b) {
-    b.addEventListener("click", openContact);
-  });
+  // The founding-family trial REQUEST form was removed at launch (2026-12-04):
+  // "Start free trial" now goes straight to sign-up in the app, and the trial
+  // is started from the parent dashboard. `contact` stays null so the Escape
+  // handler and the Contact dialog below need no other change.
+  var contact = null;
 
   // The research button opens a plain-language summary rather than the PDF
   // itself; the full paper is linked from inside it. The button's href still
@@ -1386,64 +1346,8 @@
   // honeypot field, the minimum time-on-form and the length caps inside the
   // function \u2014 which is the right trade for a form that must accept strangers.
 
-  var cfSend = document.getElementById("cf-send");
-  if (cfSend) {
-    var loadedAt = Date.now();
-    var box = document.getElementById("cf-msgbox");
-    var show = function (kind, text) { box.className = "cmsg " + kind; box.textContent = text; };
-
-    cfSend.addEventListener("click", function () {
-      var name = document.getElementById("cf-name").value.trim();
-      var email = document.getElementById("cf-email").value.trim();
-      var msg = document.getElementById("cf-msg").value.trim();
-
-      // Checked here for a fast, friendly response; checked AGAIN on the server,
-      // because anything validated only in the browser is not validated.
-      if (!name || !email || !msg) {
-        show("bad", "Please fill in your name, email and message."); return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-        show("bad", "That email address does not look right."); return;
-      }
-
-      cfSend.disabled = true;
-      cfSend.textContent = "Sending…";
-      show("", "");
-
-      fetch(CONTACT_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: name, email: email, message: msg,
-          source: "website:final-cta",
-          website: document.getElementById("cf-web").value,   // honeypot
-          elapsed: Math.round((Date.now() - loadedAt) / 1000)
-        })
-      })
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        if (d && d.success) {
-          document.getElementById("contactBody").innerHTML =
-            '<div class="eyebrow">Message sent</div>' +
-            '<h3>Thank you.</h3>' +
-            '<p style="margin-top:10px;">Your message is with us, and someone from the founding ' +
-            'team will reply — usually within a working day. We have sent a confirmation to your ' +
-            'inbox.</p>';
-        } else {
-          cfSend.disabled = false; cfSend.textContent = "Send message →";
-          show("bad", (d && d.error) || "Something went wrong. Please email contact@thinksmith.ca.");
-        }
-      })
-      .catch(function () {
-        // Never leave someone staring at a dead button: give them the address.
-        cfSend.disabled = false; cfSend.textContent = "Send message →";
-        show("bad", "We could not send that just now. Please email contact@thinksmith.ca directly.");
-      });
-    });
-  }
-
   // ── Contact (general messages, 2026-11-26) ───────────────────────────────
-  // Same endpoint and spam guards as the trial form; kind:'contact' files it
+  // Spam guards in the contact-enquiry function; kind:'contact' files it
   // in the Team Admin Contact tab. Several links open it, so the extra
   // triggers are attached here (wire() takes one trigger id).
   var msg = wire("msgOvl", "msgModal", "msgClose", "msgClose");
@@ -1451,7 +1355,7 @@
   var msgOpenedAt = Date.now();
   function openMsg(e) {
     if (e) e.preventDefault();
-    // Only one dialog at a time: the trial form links here and back.
+    // Only one dialog at a time.
     if (contact && contact.isOpen()) contact.close();
     if (policy && policy.isOpen()) policy.close();
     msgOvl.style.display = "flex";
@@ -1462,14 +1366,6 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll(".msg-open"), function (b) {
     b.addEventListener("click", openMsg);
-  });
-  // The "Join here" link inside the Contact dialog opens the trial form; close
-  // this one first so the two never stack.
-  Array.prototype.forEach.call(document.querySelectorAll("#msgOvl .contact-open"), function (b) {
-    b.addEventListener("click", function () {
-      if (msg && msg.isOpen()) msg.close();
-      document.body.style.overflow = "hidden";   // the trial form is now open
-    });
   });
 
   var mfSend = document.getElementById("mf-send");
